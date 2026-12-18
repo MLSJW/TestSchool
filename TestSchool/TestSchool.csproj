@@ -7,7 +7,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.16" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
   </ItemGroup>
 
   <ItemGroup>
@@ -20,9 +26,7 @@
     <Folder Include="Controllers\Teacher\" />
     <Folder Include="Domain\Exceptions\" />
     <Folder Include="Domain\Constants\" />
-    <Folder Include="Infrastructure\Persistence\Configurations\" />
     <Folder Include="Infrastructure\Persistence\Seed\" />
-    <Folder Include="Infrastructure\Identity\" />
     <Folder Include="Infrastructure\FileStorage\" />
     <Folder Include="BackgroundServices\" />
     <Folder Include="Middleware\" />

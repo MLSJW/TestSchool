@@ -2,10 +2,10 @@
 
 namespace TestSchool.Domain.Entities
 {
-    internal class ApplicationUser : IdentityUser<Guid>
+    public class ApplicationUser : IdentityUser<long>
     {
-        public string FirstName { get; set; }
-        public string LastName { get; set; }
+        public string FirstName { get; set; } = string.Empty;
+        public string LastName { get; set; } = string.Empty;
         public bool IsActive { get; set; }
         public DateTimeOffset CreatedAt { get; set; }
         public DateTimeOffset? UpdatedAt { get; set; }
