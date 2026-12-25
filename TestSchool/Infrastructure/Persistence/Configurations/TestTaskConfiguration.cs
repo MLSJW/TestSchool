@@ -8,6 +8,11 @@ namespace TestSchool.Infrastructure.Persistence.Configurations
     {
         public void Configure(EntityTypeBuilder<TestTask> builder)
         {
+            builder.HasOne<Topic>()
+                .WithMany()
+                .HasForeignKey(x => x.TopicId)
+                .OnDelete(DeleteBehavior.Restrict);
+
             builder.HasKey(task => task.Id);
 
             builder.HasIndex(task => new { task.TestId, task.TaskNumber })

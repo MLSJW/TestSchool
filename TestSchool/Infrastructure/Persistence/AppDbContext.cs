@@ -1,11 +1,13 @@
-﻿using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using TestSchool.Domain.Entities;
 
 namespace TestSchool.Infrastructure.Persistence
 {
-    public class ApplicationRole : IdentityRole<long> { }
+    public class ApplicationRole : IdentityRole<long>
+    {
+    }
 
     public class AppDbContext : IdentityDbContext<ApplicationUser, ApplicationRole, long>
     {
@@ -23,7 +25,9 @@ namespace TestSchool.Infrastructure.Persistence
         public DbSet<Topic> Topics { get; set; }
         public DbSet<Violation> Violations { get; set; }
 
-        public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
+        public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
+        {
+        }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

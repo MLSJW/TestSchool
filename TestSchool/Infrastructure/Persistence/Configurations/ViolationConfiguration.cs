@@ -10,8 +10,14 @@ namespace TestSchool.Infrastructure.Persistence.Configurations
         {
             builder.HasKey(violation => violation.Id);
 
-            builder.Property(violation => violation.Description).IsRequired();
-            builder.Property(violation => violation.CreatedAt).HasDefaultValueSql("CURRENT_TIMESTAMP");
+            builder.HasIndex(x => new { x.AttemptId, x.FocusRound, x.FocusEventId })
+                .IsUnique();
+
+            builder.Property(violation => violation.Description)
+                .IsRequired();
+
+            builder.Property(violation => violation.CreatedAt)
+                .HasDefaultValueSql("CURRENT_TIMESTAMP");
 
             builder.HasOne<TestAttempt>()
                 .WithMany()

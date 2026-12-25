@@ -8,9 +8,15 @@ namespace TestSchool.Infrastructure.Persistence.Configurations
     {
         public void Configure(EntityTypeBuilder<Test> builder)
         {
+            builder.HasOne<ApplicationUser>()
+                .WithMany()
+                .HasForeignKey(x => x.TeacherId)
+                .OnDelete(DeleteBehavior.Restrict);
+
             builder.HasKey(test => test.Id);
 
-            builder.Property(test => test.Title).IsRequired();
+            builder.Property(test => test.Title)
+                .IsRequired();
         }
     }
 }

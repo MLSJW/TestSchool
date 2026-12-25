@@ -8,6 +8,9 @@ namespace TestSchool.Infrastructure.Persistence.Configurations
     {
         public void Configure(EntityTypeBuilder<PuzzleSession> builder)
         {
+            builder.HasIndex(x => x.TestId)
+                .IsUnique();
+
             builder.HasKey(session => session.Id);
 
             builder.HasOne<Test>()

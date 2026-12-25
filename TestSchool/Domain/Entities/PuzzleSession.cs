@@ -1,4 +1,4 @@
-﻿using TestSchool.Domain.Enums;
+using TestSchool.Domain.Enums;
 
 namespace TestSchool.Domain.Entities
 {

@@ -1,4 +1,4 @@
-﻿namespace TestSchool.Domain.Entities
+namespace TestSchool.Domain.Entities
 {
     public class PuzzleAward
     {

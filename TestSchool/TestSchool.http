@@ -1,6 +1,6 @@
-@TestSchool_HostAddress = http://localhost:5107
+@TestSchool_HostAddress = http://localhost:5000
 
-GET {{TestSchool_HostAddress}}/weatherforecast/
+GET {{TestSchool_HostAddress}}/openapi/v1.json
 Accept: application/json
 
 ###

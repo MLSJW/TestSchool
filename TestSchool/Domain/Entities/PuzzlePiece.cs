@@ -1,4 +1,4 @@
-﻿namespace TestSchool.Domain.Entities
+namespace TestSchool.Domain.Entities
 {
     public class PuzzlePiece
     {
@@ -10,6 +10,6 @@
         public int Width { get; set; }
         public int Height { get; set; }
         public bool IsPlaced { get; set; }
-        public string ImagePath { get; set; }
+        public string ImagePath { get; set; } = string.Empty;
     }
 }

@@ -1,4 +1,4 @@
-﻿namespace TestSchool.Domain.Enums
+namespace TestSchool.Domain.Enums
 {
     public enum PuzzleSessionStatus
     {

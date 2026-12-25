@@ -8,6 +8,11 @@ namespace TestSchool.Infrastructure.Persistence.Configurations
     {
         public void Configure(EntityTypeBuilder<TestAttempt> builder)
         {
+            builder.HasIndex(x => x.TestAssignmentId)
+                .IsUnique();
+
+            builder.HasIndex(x => new { x.Status, x.OverallDeadlineAt });
+
             builder.HasKey(attempt => attempt.Id);
 
             builder.HasOne<TestAssignment>()

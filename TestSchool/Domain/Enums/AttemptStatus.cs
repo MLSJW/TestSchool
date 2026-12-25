@@ -1,10 +1,11 @@
-﻿namespace TestSchool.Domain.Enums
+namespace TestSchool.Domain.Enums
 {
     public enum AttemptStatus
     {
         InProgress,
         Completed,
-        TimeExpired, 
-        Locked
+        TimeExpired,
+        Locked,
+        ResumePending
     }
 }

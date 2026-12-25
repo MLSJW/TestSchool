@@ -8,9 +8,16 @@ namespace TestSchool.Infrastructure.Persistence.Configurations
     {
         public void Configure(EntityTypeBuilder<PuzzleAward> builder)
         {
+            builder.HasIndex(x => x.PuzzlePieceId)
+                .IsUnique();
+
+            builder.HasIndex(x => x.TestAttemptedId)
+                .IsUnique();
+
             builder.HasKey(award => award.Id);
 
-            builder.Property(award => award.AwardedAt).HasDefaultValueSql("CURRENT_TIMESTAMP");
+            builder.Property(award => award.AwardedAt)
+                .HasDefaultValueSql("CURRENT_TIMESTAMP");
 
             builder.HasOne<TestAttempt>()
                 .WithMany()

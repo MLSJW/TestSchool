@@ -1,4 +1,4 @@
-﻿using TestSchool.Domain.Enums;
+using TestSchool.Domain.Enums;
 
 namespace TestSchool.Domain.Entities
 {
@@ -10,6 +10,6 @@ namespace TestSchool.Domain.Entities
         public DateTimeOffset OverallDeadlineAt { get; set; }
         public DateTimeOffset? CompletedAt { get; set; }
         public AttemptStatus Status { get; set; }
-
+        public int FocusRound { get; set; }
     }
 }

@@ -10,8 +10,11 @@ namespace TestSchool.Infrastructure.Persistence.Configurations
         {
             builder.HasKey(item => item.Id);
 
-            builder.Property(item => item.Condition).IsRequired();
-            builder.Property(item => item.CorrectAnswer).IsRequired();
+            builder.Property(item => item.Condition)
+                .IsRequired();
+
+            builder.Property(item => item.CorrectAnswer)
+                .IsRequired();
 
             builder.HasIndex(item => new { item.TopicId, item.Difficulty });
 

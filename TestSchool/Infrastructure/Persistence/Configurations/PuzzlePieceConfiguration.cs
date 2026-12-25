@@ -10,7 +10,8 @@ namespace TestSchool.Infrastructure.Persistence.Configurations
         {
             builder.HasKey(piece => piece.Id);
 
-            builder.Property(piece => piece.ImagePath).IsRequired();
+            builder.Property(piece => piece.ImagePath)
+                .IsRequired();
 
             builder.HasIndex(piece => new { piece.PuzzleSessionId, piece.PieceNumber })
                 .IsUnique();
